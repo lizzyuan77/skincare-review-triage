@@ -1,0 +1,13 @@
+cv,model,auc,logloss,brier,precision_top10,recall_top10
+grouped by product,1 Base rate only,0.456,0.342,0.096,0.092,0.085
+grouped by product,2 Dictionary count,0.673,0.314,0.089,0.299,0.278
+grouped by product,3 Dictionary + hand flags,0.707,0.301,0.084,0.37,0.345
+grouped by product,"4 Dictionary + flags + product (category, price)",0.686,0.339,0.087,0.336,0.312
+grouped by product,5 TF-IDF words + word pairs,0.942,0.201,0.058,0.674,0.628
+grouped by product,6 TF-IDF + flags + product,0.877,0.231,0.06,0.635,0.591
+random,1 Base rate only,0.5,0.341,0.096,0.101,0.094
+random,2 Dictionary count,0.685,0.313,0.089,0.306,0.285
+random,3 Dictionary + hand flags,0.713,0.3,0.084,0.372,0.346
+random,"4 Dictionary + flags + product (category, price)",0.739,0.294,0.082,0.392,0.365
+random,5 TF-IDF words + word pairs,0.949,0.193,0.056,0.692,0.644
+random,6 TF-IDF + flags + product,0.943,0.188,0.055,0.684,0.636
