@@ -1,0 +1,3 @@
+level,test,makeup_n,skincare_n,makeup_sd,skincare_sd,p_value
+review,Levene (median-centred),9465,14760,1.19,1.12,0.004
+product (30+ reviews),Mann-Whitney on product SDs,12,34,1.26,1.14,0.388

@@ -1,0 +1,41 @@
+Training products: 51 | reviews: 19773 | negative share: 11.2 %
+                cv                                            model   auc  logloss  brier  precision_top10  recall_top10
+grouped by product                                 1 Base rate only 0.422    0.354  0.100            0.088         0.079
+grouped by product                               2 Dictionary count 0.674    0.322  0.092            0.310         0.277
+grouped by product                        3 Dictionary + hand flags 0.711    0.308  0.087            0.384         0.343
+grouped by product 4 Dictionary + flags + product (category, price) 0.725    0.310  0.087            0.367         0.327
+grouped by product                      5 TF-IDF words + word pairs 0.939    0.212  0.062            0.689         0.615
+grouped by product                       6 TF-IDF + flags + product 0.915    0.211  0.062            0.648         0.579
+            random                                 1 Base rate only 0.500    0.351  0.100            0.109         0.097
+            random                               2 Dictionary count 0.691    0.320  0.092            0.324         0.289
+            random                        3 Dictionary + hand flags 0.723    0.305  0.086            0.391         0.349
+            random 4 Dictionary + flags + product (category, price) 0.747    0.299  0.085            0.412         0.368
+            random                      5 TF-IDF words + word pairs 0.948    0.202  0.059            0.713         0.636
+            random                       6 TF-IDF + flags + product 0.940    0.196  0.057            0.698         0.623
+
+Rule: respond to top 10% by negative-word count -> precision 0.327 recall 0.292
+Random 10% -> precision 0.112 recall 0.10
+
+Vocabulary size: 26008 | avg non-zero terms per review: 67.0
+
+TOP WORDS PUSHING TOWARD NEGATIVE: disappointed, not, returned, made, broke, didn, worst, was, will not, nothing, did, money, not recommend, very disappointed, returning, had, to love, did not, awful, the worst, waste, worse, horrible, made me, wanted to, do not, even, work, return, not worth
+
+TOP WORDS PUSHING TOWARD POSITIVE: love, great, love this, works, amazing, without, perfect, best, love it, smooth, soft, little, long, use, the best, always, is, is great, this is, nice, really like, helps, cream, night, overall, hydrated, definitely, easy, goes, highly recommend
+
+Calibration by decile (grouped CV, model 5):
+dec           1      2      3      4      5      6      7      8      9      10
+predicted  0.014  0.024  0.033  0.043  0.055  0.069  0.090  0.122  0.195  0.451
+actual     0.001  0.001  0.001  0.004  0.009  0.019  0.049  0.093  0.255  0.689
+
+Negative reviews the model ranks lowest (missed):
+- 1.0 0.016 | I have acne prone skin and this concealer does a good job of covering breakouts. I wouldn't say one application lasts all day, but a touch up midday is enough to provide good coverage for the day. It 
+- 1.0 0.021 | This makes your face feel so clean! Great product to get you makeup off before you wash your face. I wear Double Wear & this is the only makeup remover that I have tried that actually removes all of i
+- 2.0 0.024 | Only moisturizer i will ever use! Its lightweight and gets absorbed into your skin quickly leaving it feeling refreshed and radiant. Plus i can use my normal foundation on top of it. Perfect for winte
+- 2.0 0.031 | #freeproduct After sampling this product during my nightly routine I can’t say I noticed a difference on my skin. I found this gel/cream a bit too gloopy and it isn’t the most pleasant to apply. Thank
+
+Capture curve (% of negative reviews found):
+capacity_pct                5     10    15    20    25    30
+method                                                      
+Negative-word dictionary  17.0  29.2  37.4  43.6  49.7  55.6
+Random                     5.0  10.0  15.0  20.0  25.0  30.0
+TF-IDF model              36.4  61.5  75.5  84.3  89.3  92.6

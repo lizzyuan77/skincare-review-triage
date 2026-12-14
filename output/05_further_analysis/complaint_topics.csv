@@ -1,0 +1,11 @@
+topic,group,share_neg_mentioning,share_pos_mentioning
+"reaction (breakout, rash, irritation)",Skincare,28.9,18.8
+"reaction (breakout, rash, irritation)",Makeup,13.1,13.5
+shade or colour,Skincare,4.0,4.7
+shade or colour,Makeup,34.4,40.8
+"wear (lasts, smudges, flakes)",Skincare,10.6,12.2
+"wear (lasts, smudges, flakes)",Makeup,25.5,33.2
+dryness or oiliness,Skincare,43.6,47.5
+dryness or oiliness,Makeup,33.2,25.8
+packaging,Skincare,7.7,7.3
+packaging,Makeup,12.3,11.9

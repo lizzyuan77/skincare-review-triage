@@ -1,0 +1,14 @@
+product_name,reviews,negatives,actual_neg_pct,predicted_neg_pct,auc
+"Take The Day Off Makeup Remover For Lids, Lashes & Lips",1477.0,85.0,5.8,5.7,0.9
+All About Clean Liquid Facial Soap,997.0,88.0,8.8,9.0,1.0
+Smart Clinical Repair Wrinkle Correcting Serum,803.0,26.0,3.2,4.0,0.9
+Quickliner For Eyes Eyeliner,617.0,59.0,9.6,8.8,0.9
+Take The Day Off Micellar Cleansing Towelettes for Face & Eyes Makeup Remover,241.0,53.0,22.0,13.8,0.9
+Moisture Surge Hydrating Supercharged Concentrate,116.0,24.0,20.7,15.0,0.9
+Redness Solutions Soothing Cleanser,86.0,12.0,14.0,12.4,0.9
+Dramatically Different Moisturizing Cream,77.0,4.0,5.2,9.6,0.9
+Moisture Surge Eye 96-Hour Hydro-Filler Concentrate,65.0,30.0,46.2,24.7,0.9
+Even Better Clinical Radical Dark Spot Corrector + Interrupter Serum,53.0,13.0,24.5,21.7,1.0
+Oil Control Mattifying Moisturizer,23.0,3.0,13.0,12.9,1.0
+Smart Clinical Repair Wrinkle Correcting Rich Cream,8.0,1.0,12.5,20.8,1.0
+Clinique For Men Super Energizer Anti-Fatigue Depuffing Eye Gel,4.0,1.0,25.0,21.2,1.0

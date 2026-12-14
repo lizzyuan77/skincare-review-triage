@@ -1,0 +1,52 @@
+Train: 51 products, 19773 reviews | Test: 13 products, 4567 reviews, 8.7 % negative
+
+HELD-OUT RESULTS
+                  method   auc  recall_top10  precision_top10  logloss  brier
+            TF-IDF model 0.944         0.679            0.593    0.154  0.045
+Negative-word dictionary 0.629         0.256            0.223      NaN    NaN
+
+CAPTURE CURVE (% of negative reviews found)
+capacity_pct                5     10    15    20    25    30
+method                                                      
+Negative-word dictionary  15.0  25.6  33.6  38.1  41.9  48.1
+TF-IDF model              43.4  67.9  81.7  87.7  90.5  94.5
+
+CALIBRATION (mean predicted vs actual share negative, by decile of predicted risk)
+decile          1        2        3        4        5        6        7        8        9        10
+reviews    457.000  457.000  456.000  457.000  457.000  456.000  457.000  456.000  457.000  457.000
+predicted    0.001    0.002    0.004    0.006    0.010    0.016    0.026    0.050    0.127    0.549
+actual       0.000    0.000    0.000    0.002    0.007    0.011    0.028    0.059    0.173    0.593
+mean predicted 0.079 vs actual 0.087
+
+BY PRODUCT
+                                                                               reviews  negatives  actual_neg_pct  predicted_neg_pct  auc
+product_name                                                                                                                             
+Take The Day Off Makeup Remover For Lids, Lashes & Lips                         1477.0       85.0             5.8                5.7  0.9
+All About Clean Liquid Facial Soap                                               997.0       88.0             8.8                9.0  1.0
+Smart Clinical Repair Wrinkle Correcting Serum                                   803.0       26.0             3.2                4.0  0.9
+Quickliner For Eyes Eyeliner                                                     617.0       59.0             9.6                8.8  0.9
+Take The Day Off Micellar Cleansing Towelettes for Face & Eyes Makeup Remover    241.0       53.0            22.0               13.8  0.9
+Moisture Surge Hydrating Supercharged Concentrate                                116.0       24.0            20.7               15.0  0.9
+Redness Solutions Soothing Cleanser                                               86.0       12.0            14.0               12.4  0.9
+Dramatically Different Moisturizing Cream                                         77.0        4.0             5.2                9.6  0.9
+Moisture Surge Eye 96-Hour Hydro-Filler Concentrate                               65.0       30.0            46.2               24.7  0.9
+Even Better Clinical Radical Dark Spot Corrector + Interrupter Serum              53.0       13.0            24.5               21.7  1.0
+Oil Control Mattifying Moisturizer                                                23.0        3.0            13.0               12.9  1.0
+Smart Clinical Repair Wrinkle Correcting Rich Cream                                8.0        1.0            12.5               20.8  1.0
+Clinique For Men Super Energizer Anti-Fatigue Depuffing Eye Gel                    4.0        1.0            25.0               21.2  1.0
+
+MISSED NEGATIVE REVIEWS (lowest predicted risk):
+- 2 0.008 | I received this Smart Clinical Repair™ Wrinkle Correcting Serum #freeproduct for my honest review.  I only had a small packet of this to try so not sure I can recommend this product as I only was able
+- 2 0.008 | You could not see the brown-black one on my Penelope-Cruz skin-tone, it is breakable and smudegable.
+
+HOWEVER, I love how you don't have to sharpen it and it seems to glide.
+- 2 0.009 | It takes off makeup good enough, but this is the oiliest makeup remover i think ive ever used. And its impossible to get the residue off that it leaves behind. 2 stars bc it takes off liquid lipstick 
+- 2 0.011 | I have used many quickliners from Clinique for years and years. I must say that the smokey brown is REALLY light and barely shows up so I use it as a base and then apply a darker powder shadow over it
+- 1 0.014 | I have always liked Clinique products. I received a few items from the line as a #freeproduct. I enjoyed the minimal fragrance in these products. I used them from 2-4 days for my combination skin. But
+
+POSITIVE REVIEWS THE MODEL WOULD ANSWER (highest predicted risk):
+- 3 0.948 | This product was recommended by an employee, I really wanted to like it but it just didn't work for me, it took the makeup off but I always felt like it left a super oily residue on my skin and I woul
+- 3 0.944 | This product is severely over hyped. There are a lot more better products out there (however, much more pricier). While it did "OK" on my dry skin, it was nothing to sing about. All because it stopped
+- 3 0.939 | I liked that this was an automatic eyeliner. I don't like sharpening all the time. I also like that it has a smudger attached. I did not like the way it went on. It did not go on easily at all. I had 
+- 5 0.937 | I read the reviews of the Urban Decay eyeliner and had to try it. I am sorry I strayed!!! I returned it after trying it twice - and was very disappointed. I promptly ordered the smoky brown quickliner
+- 3 0.914 | I was disappointed with this quickliner from clinique. The description and reviews I read stated it was long wearing. I did not find that, smeared after a couple of hours. In addition some of these "s

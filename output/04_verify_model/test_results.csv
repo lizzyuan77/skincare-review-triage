@@ -1,0 +1,3 @@
+method,auc,recall_top10,precision_top10,logloss,brier
+TF-IDF model,0.944,0.679,0.593,0.154,0.045
+Negative-word dictionary,0.629,0.256,0.223,,

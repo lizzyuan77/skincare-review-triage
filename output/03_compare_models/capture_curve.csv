@@ -1,0 +1,19 @@
+capacity_pct,method,found_pct
+5,TF-IDF model,36.4
+5,Negative-word dictionary,17.0
+5,Random,5.0
+10,TF-IDF model,61.5
+10,Negative-word dictionary,29.2
+10,Random,10.0
+15,TF-IDF model,75.5
+15,Negative-word dictionary,37.4
+15,Random,15.0
+20,TF-IDF model,84.3
+20,Negative-word dictionary,43.6
+20,Random,20.0
+25,TF-IDF model,89.3
+25,Negative-word dictionary,49.7
+25,Random,25.0
+30,TF-IDF model,92.6
+30,Negative-word dictionary,55.6
+30,Random,30.0

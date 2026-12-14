@@ -1,0 +1,62 @@
+REVIEWS: 24340 | products reviewed: 64 | brands: 1 ['CLINIQUE']
+
+RATING DISTRIBUTION
+rating
+1.0     1319
+2.0     1296
+3.0     2194
+4.0     5500
+5.0    14031
+negative (1-2 stars) share: 10.7 %
+
+Hugging Face split: {'train': 22064, 'test': 2276} | products in both halves: 56 (so we make our own split by product)
+reviews per product: median 95.5 max 2388 | top 10 products hold 57.8 % of reviews
+
+NEGATIVE RATE BY CATEGORY
+       cat1                   cat2  reviews  neg_pct
+   Skincare              Cleansers     5232      9.3
+   Skincare           Moisturizers     3902      9.8
+   Skincare               Eye Care     3416     10.5
+     Makeup                   Face     2816     19.2
+     Makeup                    Lip     2639      7.5
+     Makeup                    Eye     2292     12.1
+     Makeup            Accessories     1718      8.0
+   Skincare             Treatments     1578      9.9
+        Men               Skincare      192      5.2
+   Skincare              Sunscreen      175     20.6
+   Skincare                  Masks      149     10.1
+   Skincare Lip Balms & Treatments       92      6.5
+Bath & Body          Bath & Shower       61      9.8
+Bath & Body      Body Moisturizers       54      0.0
+        Men                Shaving       24     12.5
+
+TEXT LENGTH (characters): {'count': 24340.0, 'mean': 246.0, 'std': 63.0, 'min': 140.0, '25%': 192.0, '50%': 239.0, '75%': 297.0, 'max': 372.0}
+PRICE ($): {'count': 24340.0, 'mean': 36.5, 'std': 16.9, 'min': 18.5, '25%': 23.0, '50%': 34.0, '75%': 38.0, 'max': 85.0}
+               n    lo    hi  neg_pct
+price_band                           
+Q1 low      6290  18.5  23.0     10.1
+Q2          7017  23.5  34.0     11.4
+Q3          5960  34.5  38.0     14.0
+Q4 high     5073  39.0  85.0      6.7
+
+NEGATIVE SHARE BY TEXT FLAG
+free_sample          flagged  17.3% | neg rate if no:  11.8% | if yes:   5.7%
+mentions_skin_type   flagged  28.9% | neg rate if no:  10.6% | if yes:  11.2%
+mentions_reaction    flagged  23.0% | neg rate if no:   9.9% | if yes:  13.6%
+mentions_price       flagged   9.5% | neg rate if no:  10.4% | if yes:  14.2%
+mentions_return      flagged   2.3% | neg rate if no:   9.5% | if yes:  63.5%
+
+NEGATIVE SHARE BY LENGTH QUARTER
+len_q
+shortest    11.5
+2           10.9
+3           10.4
+longest     10.2
+
+SAMPLE NEGATIVE REVIEWS
+- 2.0 | If you like minimal coverage than you’ll like this. It did not cover my small pimples even on a second coat.
+The finish was pretty ; it’s not matte. the foundation was too light on me.
+- 2.0 | I fell in love with the other moisture surge moisturizer and bought this by mistake. It did hydrate my skin but also broke me out! Big, painful pimples on my cheeks and t-zone only days after using it. If you have dry, s
+- 2.0 | Makes me skin feel soft but that’s about it! I’ve been using twice daily as directed and have seen no reduction in my acne scarring or dark spots! Definitely not worth the price tag! Will not purchase again!
+- 2.0 | I have very straight natural eye lashes and this just didnt work for me. It almost seemed like it was already dried out as soon as I opened it. I was super disappointed because usually I love all clinique items but tarte
+- 1.0 | The youtube hype is not real with this one. Awful, does not remove my mkeup, blurs my eyes even if i barely go near them. Just a dumb gimmick. Drug store oil removers are better than this.
