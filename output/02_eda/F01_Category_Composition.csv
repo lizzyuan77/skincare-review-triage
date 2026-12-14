@@ -1,8 +1,8 @@
-"hf_split","cat1","Reviews","Share"
-"test","Makeup",923,0.405536028119508
-"test","Men",16,0.0070298769771529
-"test","Skincare",1337,0.587434094903339
-"train","Bath & Body",115,0.00521211022480058
-"train","Makeup",8542,0.387146482958666
-"train","Men",200,0.00906453952139231
-"train","Skincare",13207,0.598576867295141
+"dataset_split","cat1","Reviews","Share"
+"Training","Bath & Body",115,0.0058160117331715
+"Training","Makeup",7130,0.360592727456633
+"Training","Men",189,0.00955848884842968
+"Training","Skincare",12339,0.624032771961766
+"Test","Makeup",2335,0.511276549156996
+"Test","Men",27,0.00591197722793957
+"Test","Skincare",2205,0.482811473615065
