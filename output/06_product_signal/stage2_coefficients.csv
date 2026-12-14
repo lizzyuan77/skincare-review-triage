@@ -1,0 +1,9 @@
+model,variable,coef_per_sd
+Review text only (current model),z,2.413
++ product mood (leak-free),z,2.38
++ product mood (leak-free),product_mood,0.27
++ catalogue rating (leaks outcome),z,2.37
++ catalogue rating (leaks outcome),catalogue_rating,-0.343
++ both,z,2.366
++ both,product_mood,0.058
++ both,catalogue_rating,-0.307

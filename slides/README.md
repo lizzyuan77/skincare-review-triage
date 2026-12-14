@@ -1,3 +1,19 @@
-# Presentation
+# Presentation files
 
-Five slides for Tuesday, December 15. Put the final slide file here.
+## Current presentation
+
+**Group 9 Skincare Review Triage - Slides 1-5.pptx** is the complete deck. Its actual presentation order is research design (1), EDA (2), modelling (3), validation (4), decision analysis (5). Internal ZIP slide filenames are not the presentation order. The submitted deck is preserved unchanged.
+
+Current components: **Slide 1 Academic Research Design v5.pptx**, **Slide 2 Characteristics of Negative Reviews v3.0.pptx**, and **Slides 3-5 Modelling and Further Analysis.pptx**. Older teammate versions and speaking notes are retained for history.
+
+## Reading the numbers
+
+- Slide 2 uses development reviews only (19,773), hence 11.21% negative rather than the full-sample 10.7%.
+- Slide 3 uses the group dictionary implementation: 25.6% recall on the holdout, rounded to 26%.
+- Slides 4 and 5 include selected findings from Liz's personal analysis, shared in this deck. The personal scripts, report, and detailed outputs remain local and are not part of the group pipeline.
+- The personal dictionary uses a different tie-breaking implementation and reaches 26.8% recall / 23.4% precision. Its value ($418) and bootstrap interval (21–33%) refer to that implementation. Do not combine it with the group dictionary's 25.6% as if identical.
+- Slide 4 product signal and learning curve are exploratory extensions on an already-examined holdout. Product calibration improves about 45%; recall does not improve.
+- Slide 5 value is a scenario calculation using assumed effective benefit V, not observed profit. The 15.4% threshold follows the stated payoff formula and depends on usable probabilities. It does not guarantee realized profits or establish a causal retention effect.
+- Reaction associations are descriptive. A non-significant difference does not establish equivalence between categories.
+
+See `docs/alignment_review.md` for the full alignment check.

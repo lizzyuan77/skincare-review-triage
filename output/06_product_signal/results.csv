@@ -1,0 +1,5 @@
+model,auc,recall_top10,logloss,product_calibration_error_pts
+Review text only (current model),0.9439,0.6792,0.1534,1.6188
++ product mood (leak-free),0.9459,0.6742,0.1498,0.8925
++ catalogue rating (leaks outcome),0.9457,0.6792,0.1495,0.8938
++ both,0.9458,0.6817,0.1493,0.8702

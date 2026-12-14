@@ -8,11 +8,13 @@ Each step reads only what the steps before it wrote:
   03c_logit_explain.py    data/clean/ (training rows)   -> output/03_compare_models/logit_*
   04_verify_model.py      data/clean/ (all rows)        -> models/, output/04_verify_model/
   05_product_types.py     data/clean/                   -> output/05_further_analysis/
+  06_product_signal.py    data/clean/                   -> output/06_product_signal/
+  07_learning_curve.py    data/clean/                   -> output/07_learning_curve/
 Run from the repository root:  python code/run_all.py   (about 2 minutes)
 """
 import subprocess, sys, time
 STEPS = ['01_clean_data.py', '02_eda.py', '03_compare_models.py', '03b_tune_text_models.py',
-         '03c_logit_explain.py', '04_verify_model.py', '05_product_types.py']
+         '03c_logit_explain.py', '04_verify_model.py', '05_product_types.py', '06_product_signal.py', '07_learning_curve.py']
 for s in STEPS:
     t = time.time(); print(f'--- running code/{s}', flush=True)
     subprocess.run([sys.executable, f'code/{s}'], check=True, stdout=subprocess.DEVNULL)

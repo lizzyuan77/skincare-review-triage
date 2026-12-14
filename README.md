@@ -2,7 +2,7 @@
 
 AEDS 6300 Econometrics I (Penn, Fall 2026), Group 9: Ben Bewick, Hanfei She, Yixuan Wang, Jiaqi (Liz) Yuan.
 
-**Question.** A customer-care team can reply personally to only about 10% of product reviews. Which reviews should it answer first? We predict whether a review is negative (1 or 2 stars) from its text alone, so the same model can score messages that come without a star rating (emails, social media comments).
+**Question.** A customer-care team can reply personally to only about 10% of product reviews. Which reviews should it answer first? We predict whether a review is negative (1 or 2 stars) from its text alone, so it can produce scores without a star rating. Transfer to emails or social media comments has not been tested.
 
 **Data.** 24,340 Clinique reviews of 64 products from the Hugging Face dataset [`soma-skincare-qa`](https://huggingface.co/datasets/NeilFarmer/soma-skincare-qa), merged with each product's price and category. The dataset has no stated license; it is copied here for coursework only, with credit to the source.
 
@@ -17,15 +17,19 @@ Each stage has one script in `code/` and one folder in `output/` with the same n
 | 3 | Build and compare models (dictionary vs TF-IDF, grouped cross-validation) | [`03_compare_models.py`](code/03_compare_models.py) | [`output/03_compare_models/`](output/03_compare_models) | First round done |
 | 4 | Verify the chosen model on held-out products, check calibration | [`04_verify_model.py`](code/04_verify_model.py) | [`output/04_verify_model/`](output/04_verify_model) | Done |
 | 5 | Further analysis (skincare vs makeup, decision analysis) | [`05_product_types.py`](code/05_product_types.py) | [`output/05_further_analysis/`](output/05_further_analysis) | Product types done |
-| 6 | Conclusions and presentation | | [`slides/`](slides), [`reports/`](reports) | To do |
+| 6 | Product signal extension | [`06_product_signal.py`](code/06_product_signal.py) | [`output/06_product_signal/`](output/06_product_signal) | Exploratory results ready |
+| 7 | Learning curve | [`07_learning_curve.py`](code/07_learning_curve.py) | [`output/07_learning_curve/`](output/07_learning_curve) | Exploratory results ready |
+| 8 | Conclusions and presentation | | [`slides/`](slides), [`reports/`](reports) | Five-slide deck available |
 
-## Results so far
+## Current results
 
-- 10.7% of reviews are negative.
-- In cross-validation grouped by product, a TF-IDF logistic regression reaches AUC 0.94; a hand-written negative-word dictionary reaches 0.67.
-- If the team answers the 10% of reviews the model rates riskiest, it reaches 63% of all negative reviews; ranking by the dictionary reaches 29%.
-- The model ranks reviews well, but its probabilities are too cautious: the riskiest tenth of reviews is predicted 47% negative and is actually 67% negative. Stage 4 will check this on held-out products.
-- Makeup ratings are more spread out than skincare ratings, and the complaints differ: skincare complaints are about reactions (breakouts, rashes), makeup complaints about shade and wear.
+- Data: 24,340 Clinique reviews, 64 products. Development: 51 products / 19,773 reviews. Final holdout: 13 products / 4,567 reviews. Negative = 1 or 2 stars.
+- Development grouped CV: tuned TF-IDF logistic regression AUC 0.941, recall at 10% capacity 63.1%. Final holdout: AUC 0.944, recall 67.9%, precision 59.3%. The group dictionary baseline finds 25.6% on the holdout.
+- Holdout calibration: mean predicted negative share 7.9% vs actual 8.7%; highest-risk decile 54.9% vs 59.3%. Earlier development-stage calibration numbers are historical, not the final test results.
+- Exploratory product signal: adding other reviews' mean text log-odds reduces review-weighted product calibration error from 1.6188 to 0.8925 percentage points (about 45%). Recall changes from 67.9% to 67.4%; ranking barely changes. This requires other reviews of the same product at scoring time.
+- Learning curve: mean recall at 10% capacity is about 47%, 63%, and 68% with 5, 20, and 51 training products. Gains slow but continue. Bands show the range across training-subset draws, not confidence intervals.
+- Steps 6 and 7 reuse the already-examined holdout and are exploratory extensions, not a new untouched final test. They do not replace the saved final model.
+- Current five-slide presentation: [slides/](slides/README.md). See [alignment notes](docs/alignment_review.md) for sample definitions, assumptions, and personal-analysis results selected for the slides.
 
 ## How to run
 
@@ -33,7 +37,7 @@ The scripts form one pipeline: each step reads only what the steps before it wro
 
 ```
 pip install -r requirements.txt
-python code/run_all.py        # about 1 minute; run from this top folder
+python code/run_all.py        # runtime depends on hardware; learning curve fits 51 models; run from this top folder
 ```
 
 | Step | Script | Reads | Writes |
@@ -45,8 +49,10 @@ python code/run_all.py        # about 1 minute; run from this top folder
 | 3c | `code/03c_logit_explain.py` | clean reviews, training products only | `output/03_compare_models/logit_results.csv`, `logit_summary.txt` |
 | 4 | `code/04_verify_model.py` | clean reviews, all products | `models/final_tfidf_logit.joblib`, `output/04_verify_model/` |
 | 5 | `code/05_product_types.py` | clean reviews | `output/05_further_analysis/` |
+| 6 | `code/06_product_signal.py` | clean reviews | `output/06_product_signal/` |
+| 7 | `code/07_learning_curve.py` | clean reviews | `output/07_learning_curve/` |
 
-`code/EDA v1.1.R` (Ben) is an R version of the exploration; it reads `data/clean/` too.
+Ben's R EDA scripts are preserved. `code/EDA v1.3.R` uses the current product split and writes the slide-2 EDA tables in `output/02_eda/`; run it from the repository root. The Python runner does not execute the R scripts.
 
 ## Train/test split
 
