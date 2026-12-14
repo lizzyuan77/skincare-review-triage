@@ -2,7 +2,7 @@
 
 ## Current presentation
 
-**Group 9 Skincare Review Triage - Slides 1-5.pptx** is the complete deck. Its actual presentation order is research design (1), EDA (2), modelling (3), validation (4), decision analysis (5). Internal ZIP slide filenames are not the presentation order. The submitted deck is preserved unchanged.
+**Group 9 Skincare Review Triage - Slides 1-5.pptx** is the complete deck. Its actual presentation order is research design (1), EDA (2), modelling (3), validation (4), decision analysis (5). Internal ZIP slide filenames are not the presentation order. The complete deck has been rebuilt to repair malformed chart XML and reconnect embedded workbooks. Original files remain in the local archive. Use the complete repaired deck for presenting; older component files may still trigger chart-import warnings in Keynote.
 
 Current components: **Slide 1 Academic Research Design v5.pptx**, **Slide 2 Characteristics of Negative Reviews v3.0.pptx**, and **Slides 3-5 Modelling and Further Analysis.pptx**. Older teammate versions and speaking notes are retained for history.
 
