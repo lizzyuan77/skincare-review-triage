@@ -1,0 +1,9 @@
+Variable,R_Class,Variable_Type,Total_N,Nonmissing_N,Missing_N,Missing_Pct,Unique_Values,Mean,SD,Min,Q25,Median,Q75,Max,Mode,Mode_Count,Mode_Pct,Mean_Text_Length,Median_Text_Length,Min_Text_Length,Max_Text_Length
+source_url,character,Identifier,35898,35898,0,0,490,,,,,,,,,,,,,,
+data_type,character,Categorical,35898,35898,0,0,4,,,,,,,,consumer review,24164,67.31,,,,
+product_id,character,Identifier,35898,31809,4089,11.39,7652,,,,,,,,,,,,,,
+product_name,character,Categorical,35898,31809,4089,11.39,7582,,,,,,,,Almost Lipstick,2187,6.88,,,,
+brand,character,Categorical,35898,31809,4089,11.39,303,,,,,,,,CLINIQUE,24328,76.48,,,,
+rating,numeric,Numerical,35898,31561,4337,12.08,4075,4.209,1.038,1,4,4.526,5,5,,,,,,,
+text,character,Text,35898,24164,11734,32.69,22026,,,,,,,,,,,246.08,239,146,372
+messages,"arrow_list, vctrs_list_of, vctrs_vctr, list",Nested/List,35898,35898,0,0,34525,,,,,,,,,,,,,,
