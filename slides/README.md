@@ -1,12 +1,12 @@
 # Latest final-version files
 
-**Current presentation script:** `Group 9 presentation script.docx` is the separate Word script supplied by Liz. The Markdown transcript below is an earlier extraction from the PPTX notes and may differ.
+**Current presentation script:** `Group 9 presentation script.docx` is the separate Word script supplied by Liz. The Markdown transcript and embedded PPTX notes match this Word script. Ben presents slide 1 and hands over to Liz, who presents slides 2–5.
 
 - `Sephora Review Triage - Group 9 (final version).pptx`: latest user-supplied slides, including the embedded speech.
 - `Sephora Review Triage - Group 9 (final version).pdf`: matching PDF.
 - `Sephora Review Triage - Group 9 - Speech.md`: verbatim extracted speaker notes.
 
-These final-version files are uploaded unchanged. Pending checks: the PPTX has four content-type entries for missing slide-master files; slide 4's dictionary value is $418 / break-even $32, whereas its speech uses about $361 / $34. Resolve these before presenting. Earlier repaired and component decks remain below for reference.
+These final-version files are uploaded unchanged. Pending checks: the PPTX has four content-type entries for missing slide-master files; slide 4's dictionary value is $418 / break-even $32, whereas its speech uses about $360. Resolve these before presenting. Earlier repaired and component decks remain below for reference.
 
 ---
 
