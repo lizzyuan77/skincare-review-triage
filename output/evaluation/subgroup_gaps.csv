@@ -1,0 +1,13 @@
+dimension,group,reference,metric,group_products,reference_products,group_rate,reference_rate,gap,ci_low,ci_high,valid_bootstrap_draws,gap_over_5pp,ci_excludes_zero
+Product category,Makeup,Skincare,recall,3,8,0.644670,0.707071,-0.062401,-0.223010,0.119860,1935,True,False
+Product category,Makeup,Skincare,selected_rated_3_to_5_rate,3,8,0.417431,0.404255,0.013176,-0.220967,0.204225,1935,False,False
+Product category,Makeup,Skincare,calibration_gap,3,8,-0.011148,-0.005182,-0.005966,-0.080237,0.058272,1935,False,False
+Product category,Men,Skincare,recall,2,8,1.000000,0.707071,0.292929,0.229730,0.435607,1805,True,True
+Product category,Men,Skincare,selected_rated_3_to_5_rate,2,8,0.000000,0.404255,-0.404255,-0.590272,-0.168879,1805,True,True
+Product category,Men,Skincare,calibration_gap,2,8,-0.006893,-0.005182,-0.001711,-0.042162,0.062908,1805,False,False
+Skin-type mention,Skin-type mention,No skin-type mention,recall,13,13,0.695364,0.669355,0.026009,-0.070185,0.221888,2000,False,False
+Skin-type mention,Skin-type mention,No skin-type mention,selected_rated_3_to_5_rate,13,13,0.351852,0.437288,-0.085436,-0.204655,0.063613,2000,True,False
+Skin-type mention,Skin-type mention,No skin-type mention,calibration_gap,13,13,-0.014347,-0.005069,-0.009278,-0.032930,0.029619,2000,False,False
+Free-sample mention,Free-sample mention,No free-sample mention,recall,12,13,0.500000,0.703704,-0.203704,-0.346226,0.209916,2000,True,False
+Free-sample mention,Free-sample mention,No free-sample mention,selected_rated_3_to_5_rate,12,13,0.500000,0.396088,0.103912,-0.181818,0.229543,2000,True,False
+Free-sample mention,Free-sample mention,No free-sample mention,calibration_gap,12,13,-0.005518,-0.008950,0.003432,-0.026609,0.021537,2000,False,False

@@ -1,0 +1,14 @@
+product_id,product_name,reviews,negatives,selected,negative_caught,negative_missed,mean_predicted_rate,observed_negative_rate,recall
+P122735,"Take The Day Off Makeup Remover For Lids, Lashes & Lips",1477,85,101,48,37,0.056537,0.057549,0.564706
+P139000,All About Clean Liquid Facial Soap,997,88,110,67,21,0.089666,0.088265,0.761364
+P122765,Quickliner For Eyes Eyeliner,617,59,69,42,17,0.087697,0.095624,0.711864
+P406924,Take The Day Off Micellar Cleansing Towelettes for Face & Eyes Makeup Remover,241,53,48,37,16,0.138401,0.219917,0.698113
+P473267,Smart Clinical Repair Wrinkle Correcting Serum,803,26,37,11,15,0.040395,0.032379,0.423077
+P443383,Moisture Surge Eye 96-Hour Hydro-Filler Concentrate,65,30,24,22,8,0.246694,0.461538,0.733333
+P417984,Moisture Surge Hydrating Supercharged Concentrate,116,24,24,18,6,0.150166,0.206897,0.750000
+P201439,Redness Solutions Soothing Cleanser,86,12,15,7,5,0.124412,0.139535,0.583333
+P455622,Even Better Clinical Radical Dark Spot Corrector + Interrupter Serum,53,13,14,11,2,0.217464,0.245283,0.846154
+P398717,Dramatically Different Moisturizing Cream,77,4,9,3,1,0.096038,0.051948,0.750000
+P122683,Oil Control Mattifying Moisturizer,23,3,3,3,0,0.128952,0.130435,1.000000
+P435207,Clinique For Men Super Energizer Anti-Fatigue Depuffing Eye Gel,4,1,1,1,0,0.211996,0.250000,1.000000
+P500771,Smart Clinical Repair Wrinkle Correcting Rich Cream,8,1,2,1,0,0.208050,0.125000,1.000000

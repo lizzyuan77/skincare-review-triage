@@ -1,0 +1,13 @@
+method,capacity_pct,reviews_selected,negative_caught,negative_missed,selected_rated_3_to_5,recall,precision
+TF-IDF logistic regression,5,228,173,226,55,0.433584,0.758772
+Negative-word dictionary,5,228,60,339,168,0.150376,0.263158
+TF-IDF logistic regression,10,457,271,128,186,0.679198,0.592998
+Negative-word dictionary,10,457,102,297,355,0.255639,0.223195
+TF-IDF logistic regression,15,685,326,73,359,0.817043,0.475912
+Negative-word dictionary,15,685,134,265,551,0.335840,0.195620
+TF-IDF logistic regression,20,913,350,49,563,0.877193,0.383352
+Negative-word dictionary,20,913,152,247,761,0.380952,0.166484
+TF-IDF logistic regression,25,1142,361,38,781,0.904762,0.316112
+Negative-word dictionary,25,1142,167,232,975,0.418546,0.146235
+TF-IDF logistic regression,30,1370,377,22,993,0.944862,0.275182
+Negative-word dictionary,30,1370,192,207,1178,0.481203,0.140146
