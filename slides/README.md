@@ -1,5 +1,7 @@
 # Latest final-version files
 
+**Current presentation script:** `Group 9 presentation script.docx` is the separate Word script supplied by Liz. The Markdown transcript below is an earlier extraction from the PPTX notes and may differ.
+
 - `Sephora Review Triage - Group 9 (final version).pptx`: latest user-supplied slides, including the embedded speech.
 - `Sephora Review Triage - Group 9 (final version).pdf`: matching PDF.
 - `Sephora Review Triage - Group 9 - Speech.md`: verbatim extracted speaker notes.
